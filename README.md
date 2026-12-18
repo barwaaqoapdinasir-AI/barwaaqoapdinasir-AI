@@ -1,12 +1,11 @@
 <h1 align="center">Hi 👋, I'm Barwaako</h1>
-<h3 align="center">A passionate web developer from Somaliland</h3>
-<img align="right" alt="coding" width="400" src="https://sl.bing.net/bwCaDiGKrNQ"
+<h3 align="center">IT Graduate | Full-strack Web Developer | Ul/UX Design | Network Administration  </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=barwaaqoapdinasir-al&label=Profile%20views&color=0e75b6&style=flat" alt="barwaaqoapdinasir-al" /> </p>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 📫 How to reach me *barwaaqoapdinasir@gmail.com*
+- 📫 How to reach me *barwaaqoapdinaasir@gmail.com*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
