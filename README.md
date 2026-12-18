@@ -4,10 +4,7 @@
 IT Graduate | Full-Stack Web Developer | UI/UX Designer | Network Administrator
 </h3>
 
-<p align="center">📍 Hargeisa, Somaliland 🇸🇴</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=barwaaqopdinasir-AI&label=Profile%20Views&color=blue&style=flat" />
+<p align="center">📍 Hargeisa, Somaliland </p>
 </p>
 
 ---
